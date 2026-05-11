@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Links</title>
+  <meta name="description" content="Link in bio 聚合页">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-1: #0f172a;
+      --bg-2: #1f2937;
+      --card: rgba(255, 255, 255, 0.08);
+      --card-border: rgba(255, 255, 255, 0.2);
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --accent: #14b8a6;
+      --accent-2: #f59e0b;
+      --shadow: 0 20px 50px rgba(2, 6, 23, 0.35);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "Space Grotesk", sans-serif;
+      background:
+        radial-gradient(circle at 10% 15%, rgba(20, 184, 166, 0.28), transparent 35%),
+        radial-gradient(circle at 80% 80%, rgba(245, 158, 11, 0.25), transparent 40%),
+        linear-gradient(160deg, var(--bg-1), var(--bg-2));
+      color: var(--text);
+      display: grid;
+      place-items: center;
+      padding: 20px;
+    }
+
+    .shell {
+      width: min(560px, 100%);
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      border-radius: 18px;
+      backdrop-filter: blur(8px);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .top {
+      padding: 28px 24px 18px;
+      text-align: center;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .avatar {
+      width: 86px;
+      height: 86px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid rgba(255, 255, 255, 0.8);
+      box-shadow: 0 10px 30px rgba(2, 6, 23, 0.4);
+      background: #0b1220;
+    }
+
+    h1 {
+      margin: 14px 0 6px;
+      font-size: 30px;
+      line-height: 1.1;
+      font-weight: 700;
+      letter-spacing: 0;
+    }
+
+    .tagline {
+      margin: 0;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.5;
+    }
+
+    .links {
+      list-style: none;
+      margin: 0;
+      padding: 20px;
+      display: grid;
+      gap: 12px;
+    }
+
+    .link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      background: rgba(15, 23, 42, 0.52);
+      border-radius: 12px;
+      padding: 13px 14px;
+      transition: transform 180ms ease, border-color 180ms ease, background 180ms ease;
+    }
+
+    .link:hover,
+    .link:focus-visible {
+      transform: translateY(-2px);
+      border-color: rgba(20, 184, 166, 0.9);
+      background: rgba(30, 41, 59, 0.86);
+      outline: none;
+    }
+
+    .left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .pill {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      color: #081224;
+      background: linear-gradient(120deg, var(--accent), var(--accent-2));
+      font-weight: 700;
+      flex: 0 0 auto;
+    }
+
+    .name {
+      font-size: 16px;
+      font-weight: 500;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .arrow {
+      color: var(--muted);
+      font-size: 18px;
+      line-height: 1;
+      flex: 0 0 auto;
+    }
+
+    .foot {
+      padding: 0 20px 20px;
+      color: var(--muted);
+      text-align: center;
+      font-size: 13px;
+    }
+
+    @media (max-width: 460px) {
+      h1 { font-size: 26px; }
+      .tagline { font-size: 14px; }
+      .name { font-size: 15px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <section class="top">
+      <img
+        class="avatar"
+        src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80"
+        alt="头像">
+      <h1>Your Name</h1>
+      <p class="tagline">Builder / Creator / Operator</p>
+    </section>
+
+    <ul class="links">
+      <li><a class="link" href="https://github.com/" target="_blank" rel="noreferrer">
+        <span class="left"><span class="pill">GH</span><span class="name">GitHub</span></span>
+        <span class="arrow">→</span>
+      </a></li>
+      <li><a class="link" href="https://www.linkedin.com/" target="_blank" rel="noreferrer">
+        <span class="left"><span class="pill">IN</span><span class="name">LinkedIn</span></span>
+        <span class="arrow">→</span>
+      </a></li>
+      <li><a class="link" href="https://x.com/" target="_blank" rel="noreferrer">
+        <span class="left"><span class="pill">X</span><span class="name">X / Twitter</span></span>
+        <span class="arrow">→</span>
+      </a></li>
+      <li><a class="link" href="https://www.notion.so/" target="_blank" rel="noreferrer">
+        <span class="left"><span class="pill">NO</span><span class="name">Notion</span></span>
+        <span class="arrow">→</span>
+      </a></li>
+      <li><a class="link" href="mailto:hello@yourdomain.com">
+        <span class="left"><span class="pill">@</span><span class="name">Email Me</span></span>
+        <span class="arrow">→</span>
+      </a></li>
+    </ul>
+
+    <div class="foot">yourdomain.com</div>
+  </main>
+</body>
+</html>
